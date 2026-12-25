@@ -37,15 +37,16 @@ pip freeze > requirements.txt
 
 ### 3. Run the notebook
 
-Start JupyterLab from the project directory:
+Open `data_workflow.ipynb` in VS Code using the Python and Jupyter
+extensions. Select the Python kernel associated with the virtual
+environment and run all cells from top to bottom.
+
+Alternatively, execute the notebook from the project directory
+using the terminal:
 
 ```bash
-jupyter lab
+jupyter execute data_workflow.ipynb
 ```
-
-Open `data_workflow.ipynb`, select the Python kernel associated with the virtual environment, and run all cells from top to bottom.
-
-Alternatively, the notebook can be opened and executed in VS Code using the Python and Jupyter extensions.
 
 ## Author
 
